@@ -1,5 +1,3 @@
-Voorbeeldje van [dit](https://thewebspark.com/2018/05/13/how-to-access-excel-sheets-data-using-node-js/)
-
 Zou xlsx, xls, ods en csv moeten ondersteunen.
 
 ```JavaScript
@@ -11,7 +9,7 @@ Zou xlsx, xls, ods en csv moeten ondersteunen.
   <div id="app">
     <div>
       <h2>Select an Office Excel or LibreOffice Calc file</h2>
-      <input type="file" accept=".xls,.xlsx,.ods" @change="onFileChange">
+      <input type="file" accept=".xls,.xlsx,.ods,.csv" @change="onFileChange">
     </div>
   </div>
 </template>
